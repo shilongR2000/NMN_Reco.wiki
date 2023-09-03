@@ -1,2 +1,3 @@
 Welcome to the NMN_Reco wiki!
-This program originated as a bachelor's thesis project by a mathematics major. Currently, it's in its early stages of development. Nonetheless, I've chosen to share it on GitHub and commit to its ongoing improvement. One can only hope it may play a small role in promoting greater global recognition of Eastern traditional music. If I manage to make any meaningful contributions, it would bring me immense satisfaction.
+This program was a bachelor's graduate thesis from a student who majored in math. For now, it is far from mature. But I decided to upload it to GitHub and try to continue to build it; who knows whether it will contribute a little to Eastern traditional music being more recognized by the world.
+If I succeed in any contribution, I will be more than pleased.
